@@ -1,0 +1,87 @@
+      //  <
+      // section className = "section-features"
+      // id = "section-certifications" >
+      // <
+      // div className = "u-center-text about-u-margin-bottom-big" >
+      // <
+      // h2 className = "heading-secondary white"
+      // id = "certificates" >
+      // Certificates <
+      // /h2> < /
+      // div > <
+      // div className = "row" >
+      // <
+      // div className = "col-1-of-4" >
+      // <
+      // div className = "feature-box" >
+      // <
+      // img src = "/images/cisco.png"
+      // className = "feature-box__img" / > {
+      //   /* <i className="feature-box__icon icon-basic-world"></i> */
+      // } <
+      // h3 className = "heading-tertiary u-margin-bottom-small" > CCNA < /h3> <
+      // p className = "feature-box__text" >
+      // Network fundamentals, Network access, IP connectivity, IP services, Security fundamentals, Automation and programmability <
+      // /p> <
+      // p className = "feature-box__status" > status: active < /p> < /
+      // div > <
+      // /div>
+
+      // <
+      // div className = "col-1-of-4" >
+      // <
+      // div className = "feature-box" >
+      // <
+      // img src = "/images/cisco.png"
+      // className = "feature-box__img" / >
+      // <
+      // h3 className = "heading-tertiary u-margin-bottom-small" >
+      // CCNA SECURITY <
+      // /h3> <
+      // p className = "feature-box__text" >
+      // Installation, troubleshooting and monitoring of network devices to maintain integrity, confidentiality and availability of data and devices <
+      // /p> <
+      // p className = "feature-box__status" > status: exam preparing < /p> < /
+      // div > <
+      // /div>
+
+      // <
+      // div className = "col-1-of-4" >
+      // <
+      // div className = "feature-box" >
+      // <
+      // img src = "/images/google.png"
+      // className = "feature-box__img" / >
+      // <
+      // h3 className = "heading-tertiary u-margin-bottom-small" >
+      // Web Developer <
+      // /h3> <
+      // p className = "feature-box__text" >
+      // Front end networking, Progressive Web Apps, Performance optimization and caching, Testing and debugging, Mobile web forms <
+      // /p> <
+      // p className = "feature-box__status" > status: studing < /p> < /
+      // div > <
+      // /div>
+
+      // <
+      // div className = "col-1-of-4" >
+      // <
+      // div className = "feature-box" >
+      // <
+      // img src = "/images/mesacol.png"
+      // className = "feature-box__img" / >
+      // <
+      // h3 className = "heading-tertiary u-margin-bottom-small" >
+      // Web Developer <
+      // /h3> <
+      // p className = "feature-box__text" >
+      // HTML, CSS, LeSS, SaSS, JS, React, Angular, MVC, PHP, DB, MySQL,
+      // MangoDB, Photoshop, Axure, Github, Codepen, UI / UX, Bootstrap,
+      // Firebase <
+      // /p> <
+      // p className = "feature-box__status" > status: in process < /p> < /
+      // div > <
+      // /div> < /
+      // div >
+      //  <
+      // /section>
