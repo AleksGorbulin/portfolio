@@ -1,6 +1,7 @@
 {
   "name": "portfolio",
   "version": "0.1.0",
+  "homepage": "https://www.agorbulin.com",
   "private": true,
   "dependencies": {
     "@brainhubeu/react-carousel": "^1.13.23",

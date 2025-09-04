@@ -90,7 +90,7 @@ class Nav extends Component {
             blackOnWhite: this.state.projects || this.state.blog
 
           })
-          }>Home </Link>
+          }></Link>
 
           <button className="navbar-toggler"
             type="button" onClick={this.toggleButton}
@@ -100,7 +100,6 @@ class Nav extends Component {
           <div className={this.state.textDisplay ? "collapse navbar-collapse show" : "collapse navbar-collapse"} id="navbarNav" >
             <ul className="navbar-nav" > {
             }
-
               <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
                 <Link smooth to="/#section-projects" className={
                   classnames("nav-link", {

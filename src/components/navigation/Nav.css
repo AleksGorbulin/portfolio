@@ -1,5 +1,5 @@
 .navbar {
-  position: fixed;
+  /* position: absolute; */
   right: 0;
   top: 0;
   width: 100%;
@@ -551,7 +551,7 @@
   #mainNav.navbar-scrolled {
     -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
-    position: fixed;
+    /* position: fixed; */
     top: 0;
     z-index: 2000;
     -webkit-transition: background-color 1.5s ease;

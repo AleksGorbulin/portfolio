@@ -1,7 +1,7 @@
 .section-projects {
   background-color: #f7f7f7;
-  padding: 7rem 0 1rem 0;
-  height: 100vh;
+  padding: 7rem 0 7rem 0;
+  height: 100%;
 }
 
 @media only screen and (max-width: 56.25em) {
@@ -197,9 +197,20 @@
 }
 
 .card__picture--3 {
-  background-image: url(../../images/scheduleapp.webp),url(../../images/scheduleapp.png);;
+  background-image: url(../../images/rescuemyappliances.webp),url(../../images/rescuemyappliances.png);;
 }
-
+.card__picture--4 {
+  background-image: url(../../images/wordpressAppliance.png),url(../../images/wordpressAppliance.png);;
+}
+.card__picture--5 {
+  background-image: url(../../images/eCommerce.png),url(../../images/eCommerce.png);;
+}
+.card__picture--6 {
+  background-image: url(../../images/albumFinder.png);;
+}
+.card__picture--7 {
+  background-image: url(../../images/angularCRM.png);;
+}
 .card__heading {
   font-size: 2.8rem;
   font-weight: 300;
@@ -285,7 +296,7 @@
 }
 
 .card__price-box {
-  text-align: center;
+  text-align: left;
   color: #fff;
   margin-bottom: 8rem;
 }
@@ -363,7 +374,7 @@ only screen and (hover: none) {
   text-transform: uppercase;
   text-decoration: none;
   display: inline-block;
-  border-radius: 10rem;
+  border-radius: 0.5rem;
   -webkit-transition: all 0.2s;
   transition: all 0.2s;
   position: relative;
@@ -413,4 +424,35 @@ only screen and (hover: none) {
   z-index: -1;
   -webkit-transition: all 0.4s;
   transition: all 0.4s;
+}
+.btnGroup{
+  display: flex;
+  justify-content: space-evenly;
+}
+.gitButton{
+  text-transform: lowercase;
+  color: white;
+  border: 1px solid white !important;
+  padding: 0 1rem;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 0.5rem;
+  -webkit-transition: all 0.2s;
+  transition: all 0.2s;
+  position: relative;
+  font-size: 1.6rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+
+}
+.gitButton:hover{
+  text-decoration: none;
+  color: white;
+}
+.gitButton svg{
+  width: 2rem;
+  height: 2rem;
+  margin-right: 2px;
+  vertical-align: middle;
 }

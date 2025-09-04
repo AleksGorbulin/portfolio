@@ -13,6 +13,7 @@
   background-size: cover;
   background-position: top;
   position: relative;
+  /* background-attachment: fixed; */
 }
 
 @supports (-webkit-clip-path: polygon(0 0)) or (clip-path: polygon(0 0)) or (-webkit-clip-path: polygon(0 0)) {
@@ -356,7 +357,7 @@ body {
 
 @media only screen and (max-width: 37.5em) {
   .heading-primary--sub {
-    letter-spacing: 1.4rem;
+    letter-spacing: 1.3rem;
   }
   .hero__scroll{
     padding-bottom: 16rem;
