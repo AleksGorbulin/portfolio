@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cleanup",
+    "title": "Clean up my house",
+    "tech": ["MVC architecture", "HTML", "Vanila JS", "MySQL"],
+    "description": "This website is for a cleaning company. It's build using HTML, SASS, JS, MVC, PHP, RangeSlider polyfill. The website has the ability for quick reorder, personal cabinet, collect points.",
+    "imageClass": "card__picture--1",
+    "frontSpanClass": "card__heading-span--1",
+    "backSideClass": "card__side--back-1",
+    "demoUrl": "http://www.cleanupmyhouse.com",
+    "repoUrl": "https://github.com/alexgorbulin/cleanupmyhouse1",
+    "aos": "fade-up",
+    "buttonText": "go to project"
+  },
+  {
+    "id": "angular-crm",
+    "title": "Angular CRM",
+    "tech": ["Angular", "Bootstrap", "Node", "CSS"],
+    "description": "This is a CRM for repair company with ability to add, delete, change information. Add pictures. The CRM automatically changes the job status when all parts are received.",
+    "imageClass": "card__picture--7",
+    "frontSpanClass": "card__heading-span--3",
+    "backSideClass": "card__side--back-3",
+    "demoUrl": "https://crmangular-1bbf9.web.app",
+    "repoUrl": "https://github.com/AleksGorbulin/AngularCRM",
+    "aos": "fade-up",
+    "buttonText": "Go to project"
+  },
+  {
+    "id": "appliance-repair-php",
+    "title": "Appliance repair",
+    "tech": ["HTML", "PHP", "Bootstrap", "PHP Mailer"],
+    "description": "This is a website for an appliance repair company. There is a contact form and a call to action button. In the mobile version of this website call to action is always stuck at the bottom so that users can call the business.",
+    "imageClass": "card__picture--3",
+    "frontSpanClass": "card__heading-span--3",
+    "backSideClass": "card__side--back-3",
+    "demoUrl": "https://rescuemyappliances.com",
+    "repoUrl": "https://github.com/AleksGorbulin/rescueMyAppliances",
+    "aos": "fade-up",
+    "buttonText": "Go to project"
+  },
+  {
+    "id": "ecommerce-nutritions",
+    "title": "eCommerce nutritions",
+    "tech": ["PHP", "CSS", "PayPal", "JQuery"],
+    "description": "This is a website for an online nutrition store. The customer can add the item to the cart, edit the quantity, and delete it from the cart. There is the ability to search and categorize things. The customer is purchasing through PayPal.",
+    "imageClass": "card__picture--5",
+    "frontSpanClass": "card__heading-span--3",
+    "backSideClass": "card__side--back-3",
+    "demoUrl": "http://agorbulin.com/projects/eCommerce/php/index.php",
+    "repoUrl": "https://github.com/AleksGorbulin/superGym",
+    "aos": "fade-up",
+    "buttonText": "Go to project"
+  },
+  {
+    "id": "appliance-repair-wp",
+    "title": "Appliance repair",
+    "tech": ["Wordpress", "Elementor", "CSS", "PHP"],
+    "description": "This is a website for an appliance repair company. There is a contact form and a call to action button. This website is built with WordPress and Elementor plugins.",
+    "imageClass": "card__picture--4",
+    "frontSpanClass": "card__heading-span--3",
+    "backSideClass": "card__side--back-3",
+    "demoUrl": "http://agorbulin.com/projects/wordpress/rescuemyappliances/",
+    "repoUrl": "",
+    "aos": "fade-up",
+    "buttonText": "Go to project"
+  },
+  {
+    "id": "music-album-finder",
+    "title": "music album finder",
+    "tech": ["Angular", "CSS", "API", "Bootstrap"],
+    "description": "This is a simple app for finding music albums by artist name. It uses external API www.theaudiodb.com. Your results will be the name of the album with pictures of the album sorted by year.",
+    "imageClass": "card__picture--6",
+    "frontSpanClass": "card__heading-span--3",
+    "backSideClass": "card__side--back-3",
+    "demoUrl": "https://artistalbumfinder.web.app",
+    "repoUrl": "https://github.com/AleksGorbulin/albumFinderAPI",
+    "aos": "fade-up",
+    "buttonText": "Go to project"
+  },
+  {
+    "id": "pizza-food-truck",
+    "title": "Pizza Food Truck",
+    "tech": ["HTML", "CSS", "Vanila JS", "JQuery"],
+    "description": "This website is for the Food Truck company. The website is build using HTML, CSS, JQuery, and PHP. It has a simple back end solution for owners to update their calendar locations. The calendar helps people to find truck in different day.",
+    "imageClass": "card__picture--2",
+    "frontSpanClass": "card__heading-span--2",
+    "backSideClass": "card__side--back-2",
+    "demoUrl": "/projects/pizzapazza/index.html",
+    "repoUrl": "https://github.com/AleksGorbulin/pizzaPazza",
+    "aos": "fade-up",
+    "buttonText": "Go to project"
+  }
+]
