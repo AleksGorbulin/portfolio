@@ -532,26 +532,37 @@ class Projects extends Component {
     );
   };
 
-  render() {
-    const { loading, error, projects } = this.state;
+render() {
+  const { loading, error, projects } = this.state;
 
-    return (
-      <section
-        className="section-projects"
-        id="section-projects"
-        ref={this.setSectionRef}
-      >
-        {loading && <p>Loading projects…</p>}
-        {!loading && error && <p style={{ color: "red" }}>{error}</p>}
-
-        {!loading && !error && (
-          <div className="row">
-            {projects.map(this.renderCard)}
-          </div>
-        )}
-      </section>
-    );
+  // Break projects into chunks of 3
+  const rows = [];
+  for (let i = 0; i < projects.length; i += 3) {
+    rows.push(projects.slice(i, i + 3));
   }
+
+  return (
+    <section
+      className="section-projects"
+      id="section-projects"
+      ref={this.setSectionRef}
+    >
+      {loading && <p>Loading projects…</p>}
+      {!loading && error && <p style={{ color: "red" }}>{error}</p>}
+
+      {!loading && !error && (
+        <>
+          {rows.map((row, rowIndex) => (
+            <div className="row" key={rowIndex}>
+              {row.map(this.renderCard)}
+            </div>
+          ))}
+        </>
+      )}
+    </section>
+  );
+}
+
 }
 
 export default Projects;
