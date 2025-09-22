@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "CCNA",
+    "description": "Network fundamentals, Network access, IP connectivity, IP services, Security fundamentals, Automation and programmability",
+    "image": "/images/cisco_c.png",
+    "status": "Active to 03/03/2021",
+    "aos": "fade-up",
+    "label": "CCNA"
+  },
+  {
+    "id": 2,
+    "title": "CCNA Security",
+    "description": "Installation, troubleshooting and monitoring of network devices to maintain integrity, confidentiality and availability of data and devices",
+    "image": "/images/cisco_c.png",
+    "status": "Preparing for the exam",
+    "aos": "fade-up",
+    "label": "CCNA Security"
+  },
+  {
+    "id": 3,
+    "title": "Developing Progressive Web Apps",
+    "description": "Front end networking, Progressive Web Apps, Performance optimization and caching, Testing and debugging, Mobile web forms",
+    "image": "/images/google_c.png",
+    "status": "Preparing for the exam",
+    "aos": "fade-up",
+    "label": "PWAs"
+  },
+  {
+    "id": 4,
+    "title": "WEB Design",
+    "description": "HTML, CSS, LeSS, SaSS, JS, React, Angular, MVC, PHP,DB, MySQL, MangoDB, Photoshop, Axure, Github, Codepen, UI/UX, Bootstrap, Firebase",
+    "image": "/images/university_c.png",
+    "status": "In the process",
+    "aos": "fade-up",
+    "label": "WEB Design"
+  }
+]

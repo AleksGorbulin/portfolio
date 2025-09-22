@@ -15,7 +15,7 @@
     
 }
 
-.container_cert {
+/* .container_cert {
     position: relative;
     width: 1000px;
     display: flex;
@@ -33,7 +33,24 @@
     width: 45%;
     margin: 30px 0;
     box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, .15);
+} */
+
+.container_cert {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;   /* instead of justify-space-between, more natural spacing */
+  justify-content: center;
 }
+
+.container_cert .card_cert {
+  flex: 1 1 45%; /* two per row on desktop */
+  min-width: 300px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
 .container_cert .card_cert .card_cert_inner{
     border: 1px solid grey;
     width: 100%;
