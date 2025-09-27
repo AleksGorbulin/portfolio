@@ -4,7 +4,7 @@
     "title": "CCNA",
     "description": "Network fundamentals, Network access, IP connectivity, IP services, Security fundamentals, Automation and programmability",
     "image": "/images/cisco_c.png",
-    "status": "Active to 03/03/2021",
+    "status": "Certified",
     "aos": "fade-up",
     "label": "CCNA"
   },
@@ -13,26 +13,26 @@
     "title": "CCNA Security",
     "description": "Installation, troubleshooting and monitoring of network devices to maintain integrity, confidentiality and availability of data and devices",
     "image": "/images/cisco_c.png",
-    "status": "Preparing for the exam",
+    "status": "Certified",
     "aos": "fade-up",
     "label": "CCNA Security"
   },
   {
     "id": 3,
-    "title": "Developing Progressive Web Apps",
-    "description": "Front end networking, Progressive Web Apps, Performance optimization and caching, Testing and debugging, Mobile web forms",
-    "image": "/images/google_c.png",
-    "status": "Preparing for the exam",
+    "title": "Comptia Security+",
+    "description": "Threats, attacks and vulnerabilities, Technologies and tools, Architecture and design, Identity and access management, Risk management, Cryptography and PKI",
+    "image": "/images/comptia.png",
+    "status": "Certified",
     "aos": "fade-up",
-    "label": "PWAs"
+    "label": "Comptia Security Plus"
   },
   {
     "id": 4,
-    "title": "WEB Design",
-    "description": "HTML, CSS, LeSS, SaSS, JS, React, Angular, MVC, PHP,DB, MySQL, MangoDB, Photoshop, Axure, Github, Codepen, UI/UX, Bootstrap, Firebase",
-    "image": "/images/university_c.png",
-    "status": "In the process",
+    "title": "AWS Practitioner",
+    "description": "Cloud concepts, Security and compliance, Technology (AWS services), Billing and pricing",
+    "image": "/images/awsP.png",
+    "status": "Certified",
     "aos": "fade-up",
-    "label": "WEB Design"
+    "label": "AWS Practitioner"
   }
 ]

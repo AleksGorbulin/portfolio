@@ -95,7 +95,7 @@
 
 .container_cert .card_cert .imgBx img {
     max-width: 60px;
-    transition: 05s ease-in-out;
+    transition: 01s ease-in-out;
 }
 
 .container_cert .card_cert:hover .imgBx img {
