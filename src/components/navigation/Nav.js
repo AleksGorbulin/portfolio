@@ -33,7 +33,6 @@ class Nav extends Component {
   }
 
   toggleButton = () => {
-    console.log('STATE ', this.state.textDisplay);
     this.setState((currentState) => ({
       textDisplay: !currentState.textDisplay
     }))
@@ -41,8 +40,6 @@ class Nav extends Component {
   // Adds an event listener when the component is mount.
   componentDidMount() {
     window.addEventListener("scroll", this.handleScroll);
-    // console.log('NAVBAR CERTIFICATES TOP' + this.props.valueFromParent);
-    // console.log('NAVBAR PROJECT TOP' + this.props.valueFromProjectTop);
   }
 
   // Remove the event listener when the component is unmount.
@@ -56,12 +53,14 @@ class Nav extends Component {
       prevScrollpos
     } = this.state;
     const currentScrollPos = window.pageYOffset;
-    // const visible = prevScrollpos < currentScrollPos;
     const visible = 0 < currentScrollPos;
     const home = 0 < currentScrollPos && currentScrollPos < this.props.valueFromProjectTop;
     const projects = this.props.valueFromProjectTop <= currentScrollPos && currentScrollPos < this.props.valueFromProjectBottom;
     const certification = this.props.valueFromParent < currentScrollPos && currentScrollPos < this.props.valueFromParentBottom;
-    const blog = this.props.valueFromParentBottom <= currentScrollPos && currentScrollPos;
+    // const blog = this.props.valueFromParentBottom <= currentScrollPos && currentScrollPos;
+    const blog = this.props.valueFromParentBottom <= currentScrollPos &&
+             currentScrollPos < this.props.valueFromBlogBottom;
+
 
     this.setState({
       prevScrollpos: currentScrollPos,

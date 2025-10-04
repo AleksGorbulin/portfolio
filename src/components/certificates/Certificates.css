@@ -1,191 +1,224 @@
 
 
 .certificates {
-    padding: 8rem 0 1rem 0;
-    display: block;
-    justify-content: center;
-    background: linear-gradient(to right bottom, rgba(46, 49, 49, .8), rgba(50, 69, 69, .8));
-    background: -webkit-gradient(linear,left top,right bottom,from(rgba(46,49,49,.8)),to(rgba(50,69,69,.8))),url(../../images/macbook.webp),url(/static/media/macbook.b8e0436a.jpg);
-    background: linear-gradient(to right bottom,rgba(46,49,49,.8),rgba(50,69,69,.8)),url(../../images/macbook.webp),url(/static/media/macbook.b8e0436a.jpg);
-    /* url(/static/media/macbook.b8e0436a.jpg); */
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    
+  padding: 6rem 0 2rem 0;
+  display: block;
+  justify-content: center;
+  background: linear-gradient(
+      to right bottom,
+      rgba(46, 49, 49, 0.85),
+      rgba(50, 69, 69, 0.85)
+    ),
+    url(../../images/macbook.webp),
+    url(/static/media/macbook.b8e0436a.jpg);
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* slick wrapper fixes */
+.slick-slide {
+  display: flex !important;
+  justify-content: center;
+  padding: 15px;
+}
+
+.slick-list {
+  margin: 0 -15px;
+}
+
+.slick-slider {
+  position: relative;
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 40px;
+  color: #fff;
 }
 
 .container_cert {
-    position: relative;
-    width: 1000px;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    margin: auto;
+  width: 92%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 1rem 0;
 }
 
+/* certificate card with certificate-style design */
 .container_cert .card_cert {
-    position: relative;
-    height: 250px;
-    padding: 1rem;
-    background: #fff;
-    display: flex;
-    width: 45%;
-    margin: 30px 0;
-    box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, .15);
+  position: relative; /* ✅ makes absolute positioning work */
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* certificate effect */
+  border: 4px solid #2e4545; /* outer border */
+  padding: 12px;
+  padding-bottom: 70px; /* ✅ space reserved for button */
+  background: repeating-linear-gradient(
+    45deg,
+    #fafafa,
+    #fafafa 10px,
+    #fdfdfd 10px,
+    #fdfdfd 20px
+  );
 }
 
-
-.container_cert .card_cert .card_cert_inner{
-    border: 1px solid grey;
-    width: 100%;
+.container_cert .card_cert::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 2px solid #aaa;
+  border-radius: 4px;
+  pointer-events: none;
 }
-.container_cert .card_cert .imgBx {
-    position: absolute;
+
+.container_cert .card_cert:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.card_cert_inner {
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+}
+
+/* circle image */
+.imgBx {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #2e4545;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9f9f9;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.imgBx img {
+  max-width: 80%;
+  transition: transform 0.3s ease;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.card_cert:hover .imgBx img {
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+/* text content */
+.content_inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+}
+
+.content_inner h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  color: #2e3131;
+  font-family: "Georgia", serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.content_inner p {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #444;
+  line-height: 1.6;
+  font-family: "Times New Roman", serif;
+}
+
+/* certified button fixed to bottom */
+.card_cert > a {
+  position: absolute; /* ✅ fixed at bottom */
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 1.2rem;
+  background: #2e4545;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.card_cert > a:hover {
+  background: #1a2d2d;
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .container_cert {
+    width: 88%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container_cert .card_cert {
+    width: 90%;
+   /* width: 92vw;        make slide fill viewport width 
+    max-width: 92vw;*/
+    min-width: 0;      /* allow shrinking inside slick */
+    margin: 0 auto;
+  }
+  .card_cert_inner {
+    padding: 1.2rem 1rem;
+  }
+
+  .imgBx {
     width: 100px;
     height: 100px;
-    left: -50px;
-    top: calc(50% - 50px);
-    background: 333;
-    z-index: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    transition: 0.5s ease-in-out;
-    border-radius: 50%;
-    border: 1px solid rgba(46, 49, 49, .8);
-    background: #ffffff;
-    /* clip-path: polygon(100% 50%,84.70057014808336% 54.5684167277018%,91.0518476172854% 60.99980941685713%,82.33578363789503% 63.39392013277814%,93.30127018922194% 75%,77.76736691019323% 71.30665001530522%,80.05203820042827% 80.05203820042827%,71.30665001530522% 77.76736691019323%,75% 93.30127018922192%,63.39392013277814% 82.33578363789503%,60.99980941685714% 91.0518476172854%,54.56841672770181% 84.70057014808336%,50% 100%,45.4315832722982% 84.70057014808336%,39.000190583142874% 91.0518476172854%,36.606079867221865% 82.33578363789505%,25.00000000000001% 93.30127018922194%,28.693349984694787% 77.76736691019323%,19.947961799571733% 80.05203820042827%,22.23263308980677% 71.30665001530522%,6.698729810778076% 75.00000000000001%,17.664216362104966% 63.39392013277815%,8.948152382714603% 60.99980941685715%,15.299429851916635% 54.568416727701816%,0% 50.00000000000001%,15.299429851916635% 45.431583272298205%,8.94815238271459% 39.00019058314288%,17.66421636210496% 36.60607986722188%,6.698729810778062% 25.000000000000014%,22.23263308980676% 28.693349984694787%,19.947961799571715% 19.947961799571747%,28.69334998469477% 22.232633089806775%,24.99999999999998% 6.698729810778083%,36.60607986722184% 17.664216362104973%,39.00019058314284% 8.948152382714603%,45.43158327229816% 15.299429851916642%,49.99999999999999% 0%,54.568416727701795% 15.299429851916635%,60.99980941685711% 8.94815238271459%,63.39392013277812% 17.66421636210496%,74.99999999999997% 6.6987298107780475%,71.3066500153052% 22.23263308980675%,80.05203820042826% 19.947961799571722%,77.76736691019323% 28.69334998469477%,93.30127018922192% 24.99999999999998%,82.33578363789502% 36.60607986722184%,91.0518476172854% 39.00019058314283%,84.70057014808336% 45.43158327229816%) */
-}
-
-.container_cert .card_cert:hover .imgBx {
-    transition: 0.5s ease-in-out;
-    /* animation: clip 10s infinite; */
-}
-
-.container_cert .card_cert .imgBx:before {
-    content: attr(data-text);
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    text-align: center;
-    font-size: 4em;
-    color: rgba(255, 255, 255, .05);
-    font-weight: 700;
-    /*  */
-}
-
-  
-  @keyframes clip {
-    0% {
-      clip-path: polygon(100% 50%,84.70057014808336% 54.5684167277018%,91.0518476172854% 60.99980941685713%,82.33578363789503% 63.39392013277814%,93.30127018922194% 75%,77.76736691019323% 71.30665001530522%,80.05203820042827% 80.05203820042827%,71.30665001530522% 77.76736691019323%,75% 93.30127018922192%,63.39392013277814% 82.33578363789503%,60.99980941685714% 91.0518476172854%,54.56841672770181% 84.70057014808336%,50% 100%,45.4315832722982% 84.70057014808336%,39.000190583142874% 91.0518476172854%,36.606079867221865% 82.33578363789505%,25.00000000000001% 93.30127018922194%,28.693349984694787% 77.76736691019323%,19.947961799571733% 80.05203820042827%,22.23263308980677% 71.30665001530522%,6.698729810778076% 75.00000000000001%,17.664216362104966% 63.39392013277815%,8.948152382714603% 60.99980941685715%,15.299429851916635% 54.568416727701816%,0% 50.00000000000001%,15.299429851916635% 45.431583272298205%,8.94815238271459% 39.00019058314288%,17.66421636210496% 36.60607986722188%,6.698729810778062% 25.000000000000014%,22.23263308980676% 28.693349984694787%,19.947961799571715% 19.947961799571747%,28.69334998469477% 22.232633089806775%,24.99999999999998% 6.698729810778083%,36.60607986722184% 17.664216362104973%,39.00019058314284% 8.948152382714603%,45.43158327229816% 15.299429851916642%,49.99999999999999% 0%,54.568416727701795% 15.299429851916635%,60.99980941685711% 8.94815238271459%,63.39392013277812% 17.66421636210496%,74.99999999999997% 6.6987298107780475%,71.3066500153052% 22.23263308980675%,80.05203820042826% 19.947961799571722%,77.76736691019323% 28.69334998469477%,93.30127018922192% 24.99999999999998%,82.33578363789502% 36.60607986722184%,91.0518476172854% 39.00019058314283%,84.70057014808336% 45.43158327229816%);
-    }
-    50% {
-      clip-path: polygon(84.70057014808336% 54.5684167277018%,91.0518476172854% 60.99980941685713%,82.33578363789503% 63.39392013277814%,93.30127018922194% 75%,77.76736691019323% 71.30665001530522%,80.05203820042827% 80.05203820042827%,71.30665001530522% 77.76736691019323%,75% 93.30127018922192%,63.39392013277814% 82.33578363789503%,60.99980941685714% 91.0518476172854%,54.56841672770181% 84.70057014808336%,50% 100%,45.4315832722982% 84.70057014808336%,39.000190583142874% 91.0518476172854%,36.606079867221865% 82.33578363789505%,25.00000000000001% 93.30127018922194%,28.693349984694787% 77.76736691019323%,19.947961799571733% 80.05203820042827%,22.23263308980677% 71.30665001530522%,6.698729810778076% 75.00000000000001%,17.664216362104966% 63.39392013277815%,8.948152382714603% 60.99980941685715%,15.299429851916635% 54.568416727701816%,0% 50.00000000000001%,15.299429851916635% 45.431583272298205%,8.94815238271459% 39.00019058314288%,17.66421636210496% 36.60607986722188%,6.698729810778062% 25.000000000000014%,22.23263308980676% 28.693349984694787%,19.947961799571715% 19.947961799571747%,28.69334998469477% 22.232633089806775%,24.99999999999998% 6.698729810778083%,36.60607986722184% 17.664216362104973%,39.00019058314284% 8.948152382714603%,45.43158327229816% 15.299429851916642%,49.99999999999999% 0%,54.568416727701795% 15.299429851916635%,60.99980941685711% 8.94815238271459%,63.39392013277812% 17.66421636210496%,74.99999999999997% 6.6987298107780475%,71.3066500153052% 22.23263308980675%,80.05203820042826% 19.947961799571722%,77.76736691019323% 28.69334998469477%,93.30127018922192% 24.99999999999998%,82.33578363789502% 36.60607986722184%,91.0518476172854% 39.00019058314283%,84.70057014808336% 45.43158327229816%,100% 50%);
-    }
-     100% {
-      clip-path: polygon(91.0518476172854% 60.99980941685713%,82.33578363789503% 63.39392013277814%,93.30127018922194% 75%,77.76736691019323% 71.30665001530522%,80.05203820042827% 80.05203820042827%,71.30665001530522% 77.76736691019323%,75% 93.30127018922192%,63.39392013277814% 82.33578363789503%,60.99980941685714% 91.0518476172854%,54.56841672770181% 84.70057014808336%,50% 100%,45.4315832722982% 84.70057014808336%,39.000190583142874% 91.0518476172854%,36.606079867221865% 82.33578363789505%,25.00000000000001% 93.30127018922194%,28.693349984694787% 77.76736691019323%,19.947961799571733% 80.05203820042827%,22.23263308980677% 71.30665001530522%,6.698729810778076% 75.00000000000001%,17.664216362104966% 63.39392013277815%,8.948152382714603% 60.99980941685715%,15.299429851916635% 54.568416727701816%,0% 50.00000000000001%,15.299429851916635% 45.431583272298205%,8.94815238271459% 39.00019058314288%,17.66421636210496% 36.60607986722188%,6.698729810778062% 25.000000000000014%,22.23263308980676% 28.693349984694787%,19.947961799571715% 19.947961799571747%,28.69334998469477% 22.232633089806775%,24.99999999999998% 6.698729810778083%,36.60607986722184% 17.664216362104973%,39.00019058314284% 8.948152382714603%,45.43158327229816% 15.299429851916642%,49.99999999999999% 0%,54.568416727701795% 15.299429851916635%,60.99980941685711% 8.94815238271459%,63.39392013277812% 17.66421636210496%,74.99999999999997% 6.6987298107780475%,71.3066500153052% 22.23263308980675%,80.05203820042826% 19.947961799571722%,77.76736691019323% 28.69334998469477%,93.30127018922192% 24.99999999999998%,82.33578363789502% 36.60607986722184%,91.0518476172854% 39.00019058314283%,84.70057014808336% 45.43158327229816%,100% 50%,84.70057014808336% 54.5684167277018%);
-    }
   }
-/*  */
 
-
-.container_cert .card_cert .imgBx img {
-    max-width: 60px;
-    transition: 01s ease-in-out;
+  .content_inner h3,
+  .content_inner p,
+  .card_cert > a {
+    font-size: 1.9rem;
+  }
 }
 
-.container_cert .card_cert:hover .imgBx img {
-    max-width: 75px;
-}
-
-.container_cert .card_cert .content {
-    position: absolute;
-    right: 0;
-    width: calc(100% - 50px);
-    height: 100%;
-    padding: 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.container_cert .card_cert .content .content_inner{
-position: relative;
-
-}
-.container_cert .card_cert .content h3 {
-    margin-bottom: 5px;
-    font-size: 1.8rem;
-}
-
-.container_cert .card_cert .content p {
-    font-size: 1.5rem;
-}
-
-.container_cert .card_cert .content a {
-    display: inline-block;
-    margin-top: 10px;
-    padding: 5px 10px;
-    background: #ffffff;
-    text-decoration: none;
-    color: #333;
-    cursor: default;
-    position: absolute;
-    bottom: -10px;
-    right: 0;
-}
-
-@media(max-width:992px) {
-    .container_cert {
-        width: 100%;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .container_cert .card_cert {
-        width: 400px;
-    }
-}
-
-@media(max-width:768px) {
-    .container_cert .card_cert {
-        max-width: 300px;
-        flex-direction: column;
-        height: auto;
-    }
-
-    .container_cert .card_cert .imgBx {
-        position: relative;
-    }
-
-    .container_cert .card_cert .imgBx,
-    .container_cert .card_cert:hover .imgBx {
-        width: 150px;
-        height: 150px;
-        left: 0;
-    }
-
-    .container_cert .card_cert .imgBx {
-        max-width: 100%;
-    }
-
-    .container_cert .card_cert:hover .imgBx img {
-        max-width: 60%;
-    }
-
-    .container_cert .card_cert .content {
-        position: relative;
-        width: 100%;
-    }
-}
-@media(min-width:0px) and (max-width:768px){
-    .container_cert .card_cert .imgBx {
-        position: relative;
-        top: 0;
-        margin: 0 auto;
-        border: 0;
-    }
+@media (max-width: 480px) {
+  .content_inner h3,
+  .content_inner p,
+  .card_cert > a {
+    font-size: 1.9rem;
+  }
 }

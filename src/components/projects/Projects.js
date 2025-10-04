@@ -430,7 +430,7 @@ class Projects extends Component {
     AOS.init({ duration: 1000 });
 
     // Fetch projects.json from /public (works in dev & prod with homepage)
-    const url = `${process.env.PUBLIC_URL || ""}/projects.json`;
+    const url = `${process.env.PUBLIC_URL || ""}json/projects.json`;
     fetch(url, { cache: "no-store" })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);

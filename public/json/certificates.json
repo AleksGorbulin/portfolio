@@ -6,7 +6,8 @@
     "image": "/images/cisco_c.png",
     "status": "Certified",
     "aos": "fade-up",
-    "label": "CCNA"
+    "label": "CCNA",
+    "url": "https://www.credly.com/badges/595d9e6e-4fe6-42be-a3a6-0970e14b1245/public_url"
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "image": "/images/cisco_c.png",
     "status": "Certified",
     "aos": "fade-up",
-    "label": "CCNA Security"
+    "label": "CCNA Security",
+    "url": "https://www.credly.com/badges/ae5f16a1-3a3d-49f3-a3fe-56435cf2d452/public_url"
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "image": "/images/comptia.png",
     "status": "Certified",
     "aos": "fade-up",
-    "label": "Comptia Security Plus"
+    "label": "Comptia Security Plus",
+    "url": "https://www.credly.com/badges/4fbda302-54a9-4ddb-afe2-59a91d4cbdbe"
   },
   {
     "id": 4,
@@ -33,6 +36,7 @@
     "image": "/images/awsP.png",
     "status": "Certified",
     "aos": "fade-up",
-    "label": "AWS Practitioner"
+    "label": "AWS Practitioner",
+    "url": "https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"
   }
 ]
