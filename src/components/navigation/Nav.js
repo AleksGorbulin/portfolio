@@ -1,193 +1,97 @@
-import React, {
-  Component
-} from "react";
+import React, { useState } from "react";
 import "./Nav1.css";
-import classnames from "classnames";
-import {
-  render
-} from "@testing-library/react";
-import {
-  BrowserRouter as Router,
-  Route,
-  Switch
-} from "react-router-dom";
+import { HashLink as Link } from "react-router-hash-link";
 
-import {
-  HashLink as Link
-} from "react-router-hash-link";
+export default function Nav() {
+  const [open, setOpen] = useState(false);
 
+  return (
+    <nav
+      className="navbar navbar-expand-lg"
+      style={{
+        background: "#333",
+        color: "white",
+        position: "sticky",
+        top: 0,
+        zIndex: 1000,
+        padding: "10px 0",
+      }}
+    >
+      <div className="container d-flex justify-content-between align-items-center">
 
-class Nav extends Component {
-  constructor(props) {
-    super(props);
-    this.state = {
-      prevScrollpos: window.pageYOffset,
-      visible: false,
-      home: false,
-      certification: false,
-      projects: false,
-      blog: false,
-      textDisplay: false,
-      tempTop: ""
-    };
-  }
+        {/* Brand */}
+        <Link smooth to="/#home-header" className="navbar-brand" style={{ color: "white" }}>
+          AG
+        </Link>
 
-  toggleButton = () => {
-    this.setState((currentState) => ({
-      textDisplay: !currentState.textDisplay
-    }))
-  }
-  // Adds an event listener when the component is mount.
-  componentDidMount() {
-    window.addEventListener("scroll", this.handleScroll);
-  }
+        {/* Hamburger toggler */}
+        <button
+          className="navbar-toggler"
+          type="button"
+          onClick={() => setOpen(!open)}
+          style={{ borderColor: "white" }}
+        >
+          <span className="navbar-toggler-icon"></span>
+        </button>
 
-  // Remove the event listener when the component is unmount.
-  componentWillUnmount() {
-    window.removeEventListener("scroll", this.handleScroll);
-  }
+        {/* FULL Menu on desktop – collapsible on mobile */}
+        <div className={`navbar-collapse ${open ? "show" : ""}`}>
+          <ul className="navbar-nav ml-auto">
 
-  // Hide or show the menu.
-  handleScroll = () => {
-    const {
-      prevScrollpos
-    } = this.state;
-    const currentScrollPos = window.pageYOffset;
-    const visible = 0 < currentScrollPos;
-    const home = 0 < currentScrollPos && currentScrollPos < this.props.valueFromProjectTop;
-    const projects = this.props.valueFromProjectTop <= currentScrollPos && currentScrollPos < this.props.valueFromProjectBottom;
-    const certification = this.props.valueFromParent < currentScrollPos && currentScrollPos < this.props.valueFromParentBottom;
-    // const blog = this.props.valueFromParentBottom <= currentScrollPos && currentScrollPos;
-    const blog = this.props.valueFromParentBottom <= currentScrollPos &&
-             currentScrollPos < this.props.valueFromBlogBottom;
-
-
-    this.setState({
-      prevScrollpos: currentScrollPos,
-      visible,
-      home,
-      projects,
-      certification,
-      blog
-    });
-  };
-
-
-
-
-  render() {
-    return (
-      <nav id="mainNav" className={classnames("navbar navbar-expand-lg navbar-dark ", {
-        "navbar-scrolled": this.state.visible
-
-
-      })}
-      >
-        <div className="container" >
-          <Link smooth to="/#home-header" className={classnames("navbar-brand", {
-            active: this.state.home,
-            blackOnWhite: this.state.projects || this.state.blog
-
-          })
-          }></Link>
-
-          <button className="navbar-toggler"
-            type="button" onClick={this.toggleButton}
-          >
-            <span className="navbar-toggler-icon" > </span>
-          </button >
-          <div className={this.state.textDisplay ? "collapse navbar-collapse show" : "collapse navbar-collapse"} id="navbarNav" >
-            <ul className="navbar-nav" > {
-            }
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <Link smooth to="/#section-projects" className={
-                  classnames("nav-link", {
-                    active: this.state.projects,
-                    blackOnWhite: this.state.projects || this.state.blog
-                  })
-                } >
-                  Projects
+            <li className="nav-item">
+              <Link smooth to="/#section-projects" className="nav-link text-white">
+                Projects
               </Link>
-              </li >
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <Link smooth to="/#section-certifications" className={
-                  classnames("nav-link", {
-                    active: this.state.certification,
-                    blackOnWhite: this.state.projects || this.state.blog
-                  })
-                } >
-                  Certifications
-                </Link>
-              </li >
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <Link smooth to="/#section-blog"
-                  className={
-                    classnames("nav-link", {
-                      active: this.state.blog,
-                      blackOnWhite: this.state.projects || this.state.blog
-                    })
-                  } >
-                  Blog
+            </li>
+
+            <li className="nav-item">
+              <Link smooth to="/#section-certifications" className="nav-link text-white">
+                Certifications
               </Link>
-              </li >
-            </ul>
-            <ul className="navbar-nav ml-auto" >
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <a href="https://agorbulin.com/download.php"
-                  target="_blank"
-                  className={classnames("nav-link", {
-                    blackOnWhite: this.state.projects || this.state.blog
-                  })
-                  }
-                >
-                  Resume
-                </a>
-              </li >
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <a className={classnames("nav-link", {
-                  blackOnWhite: this.state.projects || this.state.blog
-                })
-                }
-                  href="https://linkedin.com/in/aleksandr-gorbulin-b0b37a66"
-                  target="_blank" >
-                  LinkedIn </a>
-              </li >
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <a className={classnames("nav-link", {
-                  blackOnWhite: this.state.projects || this.state.blog
-                })
-                }
-                  href="https://codepen.io/AleksGorbulin"
-                  target="_blank" >
-                  Codepen </a>
-              </li >
+            </li>
 
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <a className={classnames("nav-link", {
-                  blackOnWhite: this.state.projects || this.state.blog
-                })
-                }
-                  href="https://github.com/sany777"
-                  target="_blank" >
-                  git
-                </a>
-              </li >
-              <li className={this.state.textDisplay ? "nav-item lifloat" : "nav-item"}>
-                <a className={classnames("nav-link", {
-                  blackOnWhite: this.state.projects || this.state.blog
-                })
-                }
-                  href="mailto:Aleksgorbulin@gmail.com"
-                  target="_blank" >
-                  Email </a>
-              </li > </ul>
-          </div >
+            <li className="nav-item">
+              <Link smooth to="/#section-blog" className="nav-link text-white">
+                Blog
+              </Link>
+            </li>
 
+            <li className="nav-item">
+              <a href="https://agorbulin.com/download.php" className="nav-link text-white" target="_blank" rel="noreferrer">
+                Resume
+              </a>
+            </li>
 
+            <li className="nav-item">
+              <a href="https://linkedin.com/in/aleksandr-gorbulin-b0b37a66"
+                 className="nav-link text-white"
+                 target="_blank"
+                 rel="noreferrer">
+                LinkedIn
+              </a>
+            </li>
 
+            <li className="nav-item">
+              <a href="https://codepen.io/AleksGorbulin" className="nav-link text-white" target="_blank" rel="noreferrer">
+                Codepen
+              </a>
+            </li>
+
+            <li className="nav-item">
+              <a href="https://github.com/sany777" className="nav-link text-white" target="_blank" rel="noreferrer">
+                Git
+              </a>
+            </li>
+
+            <li className="nav-item">
+              <a href="mailto:Aleksgorbulin@gmail.com" className="nav-link text-white">
+                Email
+              </a>
+            </li>
+
+          </ul>
         </div>
-      </nav >
-    );
-  }
+      </div>
+    </nav>
+  );
 }
-export default Nav;

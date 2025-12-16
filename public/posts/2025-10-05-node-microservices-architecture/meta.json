@@ -1,0 +1,7 @@
+{
+  "title": "Building a Node.js Microservices Architecture",
+  "date": "March 20, 2025",
+  "tags": ["Node.js", "Microservices", "Architecture"],
+  "summary": "An introduction to designing a scalable microservices architecture using Node.js, Docker, and message queues.",
+  "cover": "https://picsum.photos/1200/600?random=1"
+}

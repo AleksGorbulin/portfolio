@@ -902,3 +902,24 @@ ul {
     transition: all 2s ease-out;
     color: #FF4081;
 }
+#mainNav.navbar-scrolled {
+  background: #fff !important;
+  border-bottom: 1px solid #eee;
+}
+
+#mainNav .nav-link.blackOnWhite,
+#mainNav .navbar-brand.blackOnWhite {
+  color: #111 !important;
+}
+.navbar-nav .nav-link {
+  color: white !important;
+  margin-left: 20px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30'
+   xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2'
+   stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
