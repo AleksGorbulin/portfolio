@@ -1,24 +1,44 @@
-.blogPage-header{
+/* =========================================================
+   BLOG POST PAGE
+   ========================================================= */
+
+.blogPage-header {
   background: #f5f5f5;
   border-bottom: 1px solid #ddd;
   padding: 60px 20px 30px;
   text-align: center;
 }
 
-.blogPage-header > .header-h1{
+.blogPage-header > .header-h1 {
   font-size: 3rem;
   margin-bottom: 10px;
 }
 
-.blogPage-header > p{
+.blogPage-header > p {
   color: #666;
   font-size: 1.5rem;
 }
 
-.blog-post{
+.blogPage-content {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.blogPage-image {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.blog-post {
   font-size: 1.5rem;
 }
 
+/* Back button */
 .back-button {
   display: inline-block;
   font-size: 1.5rem;
@@ -30,16 +50,18 @@
   font-weight: bold;
 }
 
-.back-button:hover{
+.back-button:hover {
   color: red;
   text-decoration: #ff4081;
 }
 
+/* =========================================================
+   STORIES SECTION + BACKGROUND VIDEO
+   ========================================================= */
+
 .section-stories {
   position: relative;
   padding: 15rem 0;
-
-  /* was: height: 100vh;  (this can clip the blog grid) */
   min-height: 100vh;
   height: auto;
 }
@@ -68,6 +90,10 @@
   object-fit: cover;
 }
 
+/* =========================================================
+   TYPOGRAPHY / UTILITIES
+   ========================================================= */
+
 .stories-heading {
   margin-top: -10rem;
 }
@@ -89,6 +115,20 @@
     margin-bottom: 5rem !important;
   }
 }
+
+.u-margin-bottom-small {
+  margin-bottom: 1.5rem !important;
+}
+
+.heading-tertiary {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   STORY CARD
+   ========================================================= */
 
 .story {
   width: 75%;
@@ -112,6 +152,9 @@
 }
 
 @media only screen and (max-width: 37.5em) {
+  html{
+    font-size: 72.5%;
+  }
   .story {
     -webkit-transform: skewX(0);
     transform: skewX(0);
@@ -122,8 +165,6 @@
   width: 15rem;
   height: 15rem;
   float: left;
-  /* -webkit-transform: translateX(-3rem) skewX(12deg);
-  transform: translateX(-3rem) skewX(12deg); */
   position: relative;
   overflow: hidden;
   border-radius: 50%;
@@ -156,11 +197,6 @@
   -webkit-transition: all 0.5s;
   transition: all 0.5s;
 }
-
-/* .story__text {
-  -webkit-transform: skewX(12deg);
-  transform: skewX(12deg);
-} */
 
 @media only screen and (max-width: 37.5em) {
   .story__text {
@@ -199,15 +235,9 @@
   filter: blur(3px) brightness(80%);
 }
 
-.heading-tertiary {
-  font-size: 1.6rem;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.u-margin-bottom-small {
-  margin-bottom: 1.5rem !important;
-}
+/* =========================================================
+   BLOG LINK / IMAGE ADJUST
+   ========================================================= */
 
 .blog-link {
   font-size: 2rem;
@@ -223,19 +253,16 @@
 }
 
 /* =========================================================
-   ADDED: BlogList / Blog Cards styling (modern grid + cards)
+   BLOG LIST / BLOG CARDS
    ========================================================= */
 
 .blog-list {
-  /* If this lives inside .section-stories, keep it readable */
   width: min(1300px, calc(100% - 32px));
   margin: 0 auto;
   padding: 16px 0 48px;
   display: grid;
   grid-template-columns: 1fr;
   gap: 16px;
-
-  /* subtle background so text is readable over bg-video */
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.10);
   border-radius: 18px;
@@ -266,17 +293,14 @@
   text-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 
-/* The card is a <Link> (<a> tag) */
 .blog-card {
   text-decoration: none;
   color: inherit;
-
   background: rgba(255, 255, 255, 0.90);
   border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.10);
-
   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
 
@@ -290,7 +314,6 @@
   transform: translateY(-2px);
 }
 
-/* Cover image */
 .blog-card img {
   display: block;
   width: 100%;
@@ -299,7 +322,6 @@
   background: rgba(0, 0, 0, 0.05);
 }
 
-/* Card content spacing */
 .blog-card h2,
 .blog-card p,
 .blog-card small {
@@ -319,8 +341,6 @@
   font-size: 1.3rem;
   line-height: 1.5;
   color: rgba(0, 0, 0, 0.70);
-
-  /* tidy summaries */
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -334,13 +354,11 @@
   font-size: 1.1rem;
 }
 
-/* Optional: nicer focus outline for keyboard users */
 .blog-card:focus-visible {
   outline: 3px solid rgba(255, 255, 255, 0.75);
   outline-offset: 4px;
 }
 
-/* Optional: dark-mode tuning if you use system dark mode */
 @media (prefers-color-scheme: dark) {
   .blog-list {
     border-color: rgba(255, 255, 255, 0.12);

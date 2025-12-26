@@ -9,13 +9,16 @@ useEffect(() => {
   fetch("/posts/index.json")
     .then((res) => res.json())
     .then((slugs) => {
-      Promise.all(
-        slugs.map((slug) =>
-          fetch(`/posts/${slug}/meta.json`)
-            .then((res) => res.json())
-            .then((meta) => ({ slug, ...meta }))
-        )
-      ).then(setPosts);
+        Promise.all(
+          slugs.map((slug) =>
+            fetch(`/posts/${slug}/meta.json`)
+              .then((res) => res.json())
+              .then((meta) => ({ slug, ...meta }))
+          )
+        ).then((posts) => {
+          posts.sort((a, b) => new Date(b.date) - new Date(a.date));
+          setPosts(posts);
+        });
     })
     .catch((err) => console.error("Error loading post index:", err));
 }, []);
@@ -33,11 +36,6 @@ useEffect(() => {
           target="_blank" // ✅ opens in a new tab
           rel="noopener noreferrer"
         >
-          {/* <img
-            src={`/posts/${post.slug}/${post.cover}`}
-            alt={post.title}
-            width="100%"
-          /> */}
           <img src={
             post.cover.startsWith("http")
               ? post.cover

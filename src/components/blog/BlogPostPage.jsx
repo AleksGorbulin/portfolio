@@ -41,31 +41,19 @@ export default function BlogPostPage() {
 
       {/* ✅ Blog post content */}
       <div
-        style={{
-          padding: "40px 20px",
-          maxWidth: "900px",
-          margin: "0 auto",
-        }}
+        className="blogPage-content"
       >
         {/* ✅ Cover image */}
         {coverSrc && (
           <img
             src={coverSrc}
             alt={meta?.title || "Blog cover"}
-            style={{
-              width: "100%",
-              maxHeight: "420px",
-              objectFit: "cover",
-              borderRadius: "16px",
-              marginBottom: "30px",
-              boxShadow: "0 12px 30px rgba(0,0,0,0.12)",
-            }}
+            className="blogPage-image"
             loading="lazy"
           />
         )}
 
         
-
         {/* ✅ Blog post body */}
         <BlogPost slug={slug} />
 
